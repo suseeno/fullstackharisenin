@@ -1,0 +1,404 @@
+/* ==========================================
+   1. RESET & GLOBAL VARIABLES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-cream: #FAF8F4;
+    --text-dark-primary: #222325;
+    --text-dark-secondary: #4A505C;
+    --text-disabled: #6C717A;
+    --border-color: #F1F1F1;
+}
+
+body {
+    background-color: var(--bg-cream);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Navbar Base styling */
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center; 
+    width: 100%;
+    max-width: 1440px;
+    height: 80px;
+    padding: 12px 120px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid rgba(58, 53, 65, 0.12); 
+}
+
+.logo-container {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+.text-video, .text-b, .text-jar { color: #F39C12; }
+.text-ela { color: #E74C3C; }
+
+/* Page Content Outer Wrapper */
+.auth-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1440px;
+    flex-grow: 1;
+    padding: 40px 20px;
+}
+
+/* ==========================================
+   2. AUTH CARD ALIGNMENT (Frame 42224)
+   ========================================== */
+.auth-card {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 36px;
+    gap: 36px;
+    width: 100%;
+    max-width: 590px;
+    min-height: 617px;
+    background: #FFFFFF;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+}
+
+/* Heading Container */
+.desc-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    gap: 10px;
+    width: 100%;
+    max-width: 525px;
+    height: 67px;
+}
+
+h2.login {
+    width: 100%;
+    height: 35px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 110%;
+    color: var(--text-dark-primary);
+    text-align: center;
+}
+
+p.subtitle {
+    width: 100%;
+    height: 22px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    text-align: center;
+    letter-spacing: 0.2px;
+    color: rgba(51, 51, 51, 0.68);
+}
+
+/* Outer Form Flow (Frame 1000004406) */
+.frame-1000004406 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 24px;
+    width: 100%;
+    max-width: 518px;
+    height: 442px;
+}
+
+/* Upper Elements Flow (Frame 1000004405) */
+.frame-1000004405 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 24px;
+    width: 100%;
+    max-width: 518px;
+    height: 330px;
+}
+
+/* Inputs Internal Flow (Frame 1000004403) */
+.frame-1000004403 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding: 0px;
+    gap: 16px;
+    width: 100%;
+    max-width: 518px;
+    height: 206px;
+}
+
+/* ==========================================
+   3. TEXT FIELD COMPONENT SPECIFICATIONS
+   ========================================== */
+.text-field-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    isolation: isolate;
+    width: 100%;
+    height: 76px;
+    align-self: stretch;
+}
+
+.label-text-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    padding: 0px 16px 4px 0px;
+    gap: 4px;
+    width: 110px;
+    height: 28px;
+}
+
+.label-text {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: var(--text-dark-secondary);
+}
+
+.span-text {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.15px;
+    color: #D32E1F;
+}
+
+/* Box Field Input */
+.field-input-box {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 4px 10px;
+    width: 100%;
+    height: 48px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background: #FFFFFF;
+    align-self: stretch;
+}
+
+.input-element {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #1D2433;
+}
+
+.input-element::placeholder {
+    color: var(--text-disabled);
+}
+
+.icon-eye {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: var(--text-disabled);
+}
+
+/* Password reset anchor */
+.lupa-password {
+    width: auto;
+    height: 22px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: var(--text-dark-secondary);
+    text-decoration: none;
+    align-self: flex-end; /* Memaksa rata kanan sesuai frame 4403 */
+}
+
+/* ==========================================
+   4. BUTTON & DIVIDER SPECIFICATIONS
+   ========================================== */
+
+/* Buttons Frame (Frame 1000004809) */
+.frame-buttons-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 16px;
+    width: 100%;
+    max-width: 518px;
+    height: 100px;
+}
+
+/* Primary Button (Masuk) */
+.btn-primary-submit {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    width: 100%;
+    height: 42px;
+    background: #3ECF4C;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary-submit span {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #FFFFFF;
+}
+
+/* Secondary Button (Daftar) */
+.btn-secondary-register {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    width: 100%;
+    height: 42px;
+    background: rgba(226, 252, 217, 0.8);
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary-register span {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #3ECF4C;
+}
+
+/* Separator Line Frame (Frame 1000004407) */
+.frame-divider-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    gap: 10px;
+    isolation: isolate;
+    width: 100%;
+    height: 22px;
+    align-self: stretch;
+    position: relative;
+}
+
+.divider-line {
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    background: var(--border-color);
+    z-index: 0;
+}
+
+.badge-atau {
+    padding: 0px 8px;
+    background: #FFFFFF;
+    z-index: 1;
+}
+
+.text-atau {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: var(--text-dark-secondary);
+}
+
+/* Google OAuth Button */
+.btn-google-oauth {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    width: 100%;
+    height: 42px;
+    background: #FFFFFF;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.content-google {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0px;
+    gap: 8px;
+    width: 197px;
+    height: 22px;
+}
+
+.content-google img {
+    width: 15px;
+    height: 20px;
+}
+
+.btn-text-google {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: var(--text-dark-secondary);
+}
+
+/* ==========================================
+   5. RESPONSIVE BREAKPOINTS (Mobile Optimization)
+   ========================================== */
+@media screen and (max-width: 768px) {
+    .navbar { padding: 12px 40px; }
+    .auth-card { padding: 24px; }
+}
+
+@media screen and (max-width: 480px) {
+    .navbar { padding: 12px 20px; }
+    .auth-card { padding: 20px 16px; gap: 24px; }
+    h2.login { font-size: 26px; }
+}

@@ -1,11 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Masuk ke Akun - videobelajar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@400;600&family=Roboto:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    h1 Hello World</h1>
+
+    <header class="navbar">
+        <div class="logo-container">
+            <span class="text-video">video</span><span class="text-b">b</span><span class="text-ela">ela</span><span class="text-jar">jar</span>
+        </div>
+    </header>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="desc-container">
+                <h2 class="login">Masuk ke Akun</h2>
+                <p class="subtitle">Yuk, lanjutin belajarmu di videobelajar.</p>
+            </div>
+            <form id="loginForm" action="#" class="frame-1000004406">
+                
+            <div class="frame-1000004405">    
+                    <div class="frame-1000004403">
+                        <div class="text-field-group">
+                            <div class="label-text-wrapper">
+                                <label for="Email" class="label-text">E-Mail</label>
+                                <span class="span-text">*</span>
+                            </div>
+                            <div class="field-input-box">
+                                <input type="email" id="Email" name="Email" class="input-element" placeholder="Masukkan alamat email Anda" required>
+                            </div>
+                        </div>
+
+                        <div class="text-field-group">
+                            <div class="label-text-wrapper">
+                                <label for="password" class="label-text">Kata Sandi</label>
+                                <span class="span-text">*</span>
+                            </div>
+                            <div class="field-input-box">
+                                <input type="password" id="password" name="password" class="input-element" placeholder="Masukkan kata sandi" required>
+                                <div class="icon-eye" id="passwordToggle">
+                                    <i class="fa-regular fa-eye-slash"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="lupa-password">Lupa Password?</a>
+                    <div class="frame-buttons-group">
+                        <button type="submit" class="btn-primary-submit">
+                            <span>Masuk</span>
+                        </button>
+                        <button type="button" class="btn-secondary-register">
+                            <span>Daftar</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="frame-divider-container">
+                    <div class="divider-line"></div>
+                    <div class="badge-atau">
+                        <span class="text-atau">atau</span>
+                    </div>
+                </div>
+                <button type="button" class="btn-google-oauth">
+                    <div class="content-google">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google Logo">
+                        <span class="btn-text-google">Masuk dengan Google</span>
+                    </div>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- <script>
+        const passwordToggle = document.getElementById('passwordToggle');
+        const passwordInput = document.getElementById('password');
+        const eyeIcon = passwordToggle.querySelector('i');
+
+        passwordToggle.addEventListener('click', () => {
+            const isPassword = passwordInput.type === 'password';
+            passwordInput.type = isPassword ? 'text' : 'password';
+            eyeIcon.classList.toggle('fa-eye-slash');
+            eyeIcon.classList.toggle('fa-eye');
+        });
+    </script> -->
 </body>
 </html>
