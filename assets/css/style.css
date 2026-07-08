@@ -21,6 +21,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    cursor: pointer;
 }
 
 /* Navbar Base styling */
@@ -247,11 +248,9 @@ p.subtitle {
     align-self: flex-end; /* Memaksa rata kanan sesuai frame 4403 */
 }
 
-/* ==========================================
-   4. BUTTON & DIVIDER SPECIFICATIONS
-   ========================================== */
 
-/* Buttons Frame (Frame 1000004809) */
+
+
 .frame-buttons-group {
     display: flex;
     flex-direction: column;
@@ -383,15 +382,17 @@ p.subtitle {
 .btn-text-google {
     font-family: 'DM Sans', sans-serif;
     font-weight: 700;
-    font-size: 16px;
+    font-size: 14px;
     line-height: 140%;
     letter-spacing: 0.2px;
     color: var(--text-dark-secondary);
 }
+image {
+    width: 20px;
+    height: 30px;
+}   
 
-/* ==========================================
-   5. RESPONSIVE BREAKPOINTS (Mobile Optimization)
-   ========================================== */
+
 @media screen and (max-width: 768px) {
     .navbar { padding: 12px 40px; }
     .auth-card { padding: 24px; }
